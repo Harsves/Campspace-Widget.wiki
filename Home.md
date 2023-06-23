@@ -1,1 +1,3 @@
-Welcome to the Campspace-proof-of-concept wiki!
+Een widget voor verhuurders van Campspace die een eigen website hebben. Ze kunnen de widget implementeren in hun eigen website doormidden van een kleine snippet code.
+
+Een verhuurder die hun accomodaties bij Campspace hebben aangeboden en ook een eigen website hebben kunnen deze widget in hun website implementeren. Zo kunnen gebruikers van de website van de verhuurder makkelijk naar de pagina van Campspace als ze besluiten te boeken.
